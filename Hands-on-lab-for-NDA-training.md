@@ -29,6 +29,9 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 > All lab user will use **‘iln1’**, Jump-host server IP address : **207.108.8.69**
 
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty1.png)
+
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty2.png)
+
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty3.png)
+
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty4.png)
