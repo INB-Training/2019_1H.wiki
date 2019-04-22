@@ -5,7 +5,7 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 1. Please check your wireless network and connect to  ‘Intel_Network’  for SSID WiFi Network
 * Make sure your wireless adapter is set to dynamically obtain an IP address 
 * Connect to the wireless network
-> `Wifi Name: Intel_Network, Wifi Password: Training`
+> `Wifi Name: **Intel_Network**, Wifi Password: **Training**`
 
 
 2. Install SSH Client terminal(If SSH Client terminal is already installed, skip to step 3)
@@ -22,6 +22,6 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 3. SSH Client terminal setting for SSH tunneling(Destination IP: Your assigned access VM)
 
 `For PuTTY setting, launch PuTTY program, select ‘Session’ to type in the following information in red box, and then select ‘Connection’ to set options in red box, and lastly choose ‘Tunnels’ to add port forwarding setting`
-`(All lab user will use ‘iln1’, Jump-host server IP address : 207.108.8.69)`
+> All lab user will use **‘iln1’**, Jump-host server IP address : **207.108.8.69**
 
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty1.png)
