@@ -1,4 +1,4 @@
-# Welcome to 2018 1H INB NDA Training
+# Welcome to Hands on lab for NDA training
 
 
 
