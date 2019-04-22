@@ -7,8 +7,9 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 * Connect to the wireless network
 > `Wifi Name: Intel_Network, Wifi Password: Training`
 
+
 2. Install SSH Client terminal(If SSH Client terminal is already installed, skip to step 3)
-*  Windows OS	
+*  Windows OS(PuTTY or MobaXterm)
 > Install PuTTY :
 > https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
 
@@ -17,7 +18,8 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 * MacOS/Linux : Application -> Terminal
 * Chrome OS : Chrome app store -> Secure Shell app
 
-3.	SSH Client terminal setting for SSH tunneling(Destination IP: Your assigned access VM)
 
-For PuTTY setting, launch PuTTY program, select ‘Session’ to type in the following information in red box, and then select ‘Connection’ to set options in red box, and lastly choose ‘Tunnels’ to add port forwarding setting
-(All lab user will use ‘iln1’, Jump-host server IP address : 207.108.8.69)
+3. SSH Client terminal setting for SSH tunneling(Destination IP: Your assigned access VM)
+
+`For PuTTY setting, launch PuTTY program, select ‘Session’ to type in the following information in red box, and then select ‘Connection’ to set options in red box, and lastly choose ‘Tunnels’ to add port forwarding setting`
+`(All lab user will use ‘iln1’, Jump-host server IP address : 207.108.8.69)`
