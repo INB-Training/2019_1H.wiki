@@ -5,7 +5,7 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 1. Please check your wireless network and connect to  ‘Intel_Network’  for SSID WiFi Network
 * Make sure your wireless adapter is set to dynamically obtain an IP address 
 * Connect to the wireless network
-> `Wifi Name: **Intel_Network**, Wifi Password: **Training**`
+> Wifi Name: **Intel_Network**, Wifi Password: **Training**
 
 
 2. Install SSH Client terminal(If SSH Client terminal is already installed, skip to step 3)
