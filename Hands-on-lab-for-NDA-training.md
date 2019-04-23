@@ -28,10 +28,11 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 `For PuTTY setting, launch PuTTY program, select ‘Session’ to type in the following information in red box, and then select ‘Connection’ to set options in red box, and lastly choose ‘Tunnels’ to add port forwarding setting`
 > All lab user will use **‘iln1’**, Jump-host server IP address : **207.108.8.69**
 
+> Go to 'Session'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty1.png)
-
+> Go to 'Session'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty2.png)
-
+> Go to 'Session'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty3.png)
 > Don't forget to save the session to relogin(1-2-3)
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty4.png)
