@@ -30,9 +30,9 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 
 > Go to 'Session'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty1.png)
-> Go to 'Session'
+> Go to 'Connection' -> 'Data'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty2.png)
-> Go to 'Session'
+> Go to 'Connection' -> 'SSH' -> 'Tunnel'
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty3.png)
-> Don't forget to save the session to relogin(1-2-3)
+> Go back to 'Session', Don't forget to save the session to relogin(1-2-3)
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty4.png)
