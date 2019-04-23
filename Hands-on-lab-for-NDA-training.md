@@ -36,3 +36,6 @@ This guide provides instructions that allow you to access INB NDA HoL(Hands-on-L
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty3.png)
 > Go back to 'Session', Don't forget to save the session to relogin(1-2-3)
 ![](https://github.com/INB-Training/2019_1H/blob/master/putty4.png)
+
+4. Install NX Nomachine
+https://www.nomachine.com/download/
